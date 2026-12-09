@@ -1,0 +1,16 @@
+{
+  "name": "contacts-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "sqlite3": "^6.0.1"
+  },
+  "scripts": {
+    "create": "node ./createDB.js",
+    "insert": "node ./insertUser.js",
+    "read": "node ./readDB.js",
+    "update": "node ./updateDB.js",
+    "delete": "node ./deleteDB.js"
+  }
+}
