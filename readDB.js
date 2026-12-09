@@ -16,6 +16,9 @@ if (filterKey) {
   const query = `SELECT * FROM contacts WHERE ${filterKey} = ?`;
   db.all(query, [filters[filterKey]], (err, rows) => {
     if (err) return console.error(err.message);
+console.info(
+  "Найдено по фильтру:",
+);
     console.table(rows.length ? rows : "Контакт не найден");
     console.warn(
       "Формат фильтра: node readDB.js --name <name> | --phone <phone> | --email <email> или npm run read -- --name <name> | --phone <phone> | --email <email>"
@@ -26,6 +29,9 @@ if (filterKey) {
   db.all("SELECT * FROM contacts", (err, rows) => {
     if (err) return console.error(err.message);
     console.table(rows.length ? rows : "Контактов нет");
+    console.warn(
+      "Формат фильтра: node readDB.js --name <name> | --phone <phone> | --email <email> или npm run read -- --name <name> | --phone <phone> | --email <email>",
+    );
     db.close();
   });
 }

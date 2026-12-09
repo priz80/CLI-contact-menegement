@@ -62,6 +62,38 @@ db.serialize(() => {
       if (err) {
         if (err.message.includes("UNIQUE constraint failed")) {
           console.warn("Контакт с таким именем или телефоном уже существует");
+          if (name) {
+            db.all(
+              "SELECT* FROM contacts WHERE name=?",
+              [name],
+              (err, rows) => {
+                if (err) {
+                  console.error(err.message);
+                  return;
+                }
+                if (rows.length > 0) {
+                  console.info("Совпадение name:");
+                  console.table(rows);
+                }
+              },
+            );
+          }
+          if (phone) {
+            db.all(
+              "SELECT* FROM contacts WHERE phone=?",
+              [phone],
+              (err, rows) => {
+                if (err) {
+                  console.error(err.message);
+                  return;
+                }
+                if (rows.length > 0) {
+                  console.info("Совпадение phone:");
+                  console.table(rows);
+                }
+              },
+            );
+          }
         } else {
           console.error("Ошибка:", err.message);
         }
