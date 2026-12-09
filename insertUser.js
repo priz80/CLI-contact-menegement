@@ -14,6 +14,7 @@ const usageText =
 // --- Валидация на уровне JS ---
 
 if (!name) {
+  console.warn("Поле name обязательно");
   console.warn(usageText);
   process.exit(1);
 }

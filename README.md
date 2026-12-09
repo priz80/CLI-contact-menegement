@@ -68,6 +68,9 @@ npm run insert -- --name "Igor" --phone "+79991234567" --email "igor@mail.ru"
 
 # Без email (опционально)
 npm run insert -- --name "Vasyl" --phone "+79997654321"
+
+# Имя с пробелом — значение в кавычках
+npm run insert -- --name "Djon Li" --phone "+79991112233" --email "jon@example.com"
 ```
 
 ### 3. Просмотр контактов
@@ -114,6 +117,7 @@ npm run create
 # Добавление контактов
 npm run insert -- --name "Igor" --phone "+79991234567" --email "igor@mail.ru"
 npm run insert -- --name "Vasyl" --phone "+79997654321" --email "vasyl@gmail.com"
+npm run insert -- --name "Djon Li" --phone "+79991112233" --email "jon@example.com"
 
 # Поиск
 npm run read -- --name "Igor"
