@@ -27,10 +27,10 @@ npm install
 ├── shared/
 │   └── db.js             # Модуль подключения к БД
 ├── createDB.js           # Создание таблицы
-├── insertUser.js         # Добавление контакта
-├── readDB.js             # Чтение контактов
-├── updateDB.js           # Обновление контакта
-├── deleteDB.js           # Удаление контакта
+├── AddUser.js         # Добавление контакта
+├── ReadUsersList.js             # Чтение контактов
+├── UpdateUser.js           # Обновление контакта
+├── DeleteUser.js           # Удаление контакта
 └── contacts.sqlite       # Файл базы данных (создаётся автоматически)
 ```
 

@@ -8,9 +8,9 @@
   },
   "scripts": {
     "create": "node ./createDB.js",
-    "insert": "node ./insertUser.js",
-    "read": "node ./readDB.js",
-    "update": "node ./updateDB.js",
-    "delete": "node ./deleteDB.js"
+    "insert": "node ./AddUser.js",
+    "read": "node ./ReadUsersList.js",
+    "update": "node ./UpdateUser.js",
+    "delete": "node ./DeleteUser.js"
   }
 }
